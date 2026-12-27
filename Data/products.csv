@@ -1,0 +1,117 @@
+﻿product_id,product_name,category,brand_type,composition,mrp,selling_price,requires_rx
+1,Feverol 650 Tablet,Fever & Cold,Branded,Paracetamol 650mg,34.00,29.87,0
+2,Paracetamol 650mg Tablet (Generic),Fever & Cold,Generic,Paracetamol 650mg,18.33,16.30,0
+3,Pyremol 500 Tablet,Fever & Cold,Branded,Paracetamol 500mg,22.00,17.86,0
+4,Paracetamol 500mg Tablet (Generic),Fever & Cold,Generic,Paracetamol 500mg,7.81,6.26,0
+5,Allercet 10 Tablet,Fever & Cold,Branded,Cetirizine 10mg,28.00,23.64,0
+6,Cetirizine 10mg Tablet (Generic),Fever & Cold,Generic,Cetirizine 10mg,16.55,13.73,0
+7,Montair LC Tablet,Fever & Cold,Branded,Levocetirizine 5mg + Montelukast 10mg,190.00,174.76,1
+8,Levocetirizine 5mg + Montelukast 10mg Tablet (Generic),Fever & Cold,Generic,Levocetirizine 5mg + Montelukast 10mg,113.21,96.46,1
+9,Koflin DX Syrup,Fever & Cold,Branded,Dextromethorphan + Chlorpheniramine,125.00,115.99,0
+10,Dextromethorphan + Chlorpheniramine Syrup (Generic),Fever & Cold,Generic,Dextromethorphan + Chlorpheniramine,76.05,67.23,0
+11,Coldex Plus Tablet,Fever & Cold,Branded,Phenylephrine + Chlorpheniramine + Paracetamol,62.00,52.19,0
+12,Phenylephrine + Chlorpheniramine + Paracetamol Tablet (Generic),Fever & Cold,Generic,Phenylephrine + Chlorpheniramine + Paracetamol,23.26,19.72,0
+13,Azibact 500 Tablet,Fever & Cold,Branded,Azithromycin 500mg,120.00,113.90,1
+14,Azithromycin 500mg Tablet (Generic),Fever & Cold,Generic,Azithromycin 500mg,44.30,41.38,1
+15,Mucolite Syrup,Fever & Cold,Branded,Ambroxol + Guaifenesin,110.00,103.75,0
+16,Ambroxol + Guaifenesin Syrup (Generic),Fever & Cold,Generic,Ambroxol + Guaifenesin,57.93,53.13,0
+17,Glycomet 500 Tablet,Diabetes,Branded,Metformin 500mg,45.00,41.42,1
+18,Metformin 500mg Tablet (Generic),Diabetes,Generic,Metformin 500mg,26.75,22.33,1
+19,Glimpex 2 Tablet,Diabetes,Branded,Glimepiride 2mg,140.00,124.66,1
+20,Glimepiride 2mg Tablet (Generic),Diabetes,Generic,Glimepiride 2mg,57.98,48.62,1
+21,Glimpex M1 Tablet,Diabetes,Branded,Metformin 500mg + Glimepiride 1mg,160.00,138.81,1
+22,Metformin 500mg + Glimepiride 1mg Tablet (Generic),Diabetes,Generic,Metformin 500mg + Glimepiride 1mg,73.22,66.19,1
+23,Sitavia 100 Tablet,Diabetes,Branded,Sitagliptin 100mg,420.00,376.06,1
+24,Sitagliptin 100mg Tablet (Generic),Diabetes,Generic,Sitagliptin 100mg,208.33,192.32,1
+25,Vildamax 50 Tablet,Diabetes,Branded,Vildagliptin 50mg,310.00,294.42,1
+26,Vildagliptin 50mg Tablet (Generic),Diabetes,Generic,Vildagliptin 50mg,151.79,139.34,1
+27,Tenelix 20 Tablet,Diabetes,Branded,Teneligliptin 20mg,180.00,169.49,1
+28,Teneligliptin 20mg Tablet (Generic),Diabetes,Generic,Teneligliptin 20mg,78.16,66.37,1
+29,Telmicor 40 Tablet,Cardiac,Branded,Telmisartan 40mg,115.00,94.94,1
+30,Telmisartan 40mg Tablet (Generic),Cardiac,Generic,Telmisartan 40mg,41.27,34.21,1
+31,Amlopress 5 Tablet,Cardiac,Branded,Amlodipine 5mg,48.00,43.42,1
+32,Amlodipine 5mg Tablet (Generic),Cardiac,Generic,Amlodipine 5mg,29.14,23.81,1
+33,Atorlip 10 Tablet,Cardiac,Branded,Atorvastatin 10mg,105.00,95.05,1
+34,Atorvastatin 10mg Tablet (Generic),Cardiac,Generic,Atorvastatin 10mg,56.97,49.26,1
+35,Rozucor 10 Tablet,Cardiac,Branded,Rosuvastatin 10mg,230.00,210.31,1
+36,Rosuvastatin 10mg Tablet (Generic),Cardiac,Generic,Rosuvastatin 10mg,146.90,125.10,1
+37,Metocard 50 Tablet,Cardiac,Branded,Metoprolol 50mg,95.00,76.73,1
+38,Metoprolol 50mg Tablet (Generic),Cardiac,Generic,Metoprolol 50mg,37.48,34.16,1
+39,Clopivas 75 Tablet,Cardiac,Branded,Clopidogrel 75mg,140.00,113.65,1
+40,Clopidogrel 75mg Tablet (Generic),Cardiac,Generic,Clopidogrel 75mg,61.62,55.10,1
+41,Pantocid 40 Tablet,Digestive,Branded,Pantoprazole 40mg,160.00,145.43,1
+42,Pantoprazole 40mg Tablet (Generic),Digestive,Generic,Pantoprazole 40mg,95.69,86.62,1
+43,Rabiza D Capsule,Digestive,Branded,Rabeprazole 20mg + Domperidone 30mg,210.00,195.50,1
+44,Rabeprazole 20mg + Domperidone 30mg Capsule (Generic),Digestive,Generic,Rabeprazole 20mg + Domperidone 30mg,80.49,65.37,1
+45,Emeset 4 Tablet,Digestive,Branded,Ondansetron 4mg,60.00,56.49,1
+46,Ondansetron 4mg Tablet (Generic),Digestive,Generic,Ondansetron 4mg,24.05,21.64,1
+47,Lactoease Syrup,Digestive,Branded,Lactulose Solution,240.00,207.78,0
+48,Lactulose Solution Syrup (Generic),Digestive,Generic,Lactulose Solution,143.99,115.82,0
+49,Ranitac 150 Tablet,Digestive,Branded,Ranitidine 150mg,35.00,30.77,0
+50,Ranitidine 150mg Tablet (Generic),Digestive,Generic,Ranitidine 150mg,19.32,17.44,0
+51,Aceclo Plus Tablet,Pain Relief,Branded,Aceclofenac + Paracetamol,75.00,65.46,1
+52,Aceclofenac + Paracetamol Tablet (Generic),Pain Relief,Generic,Aceclofenac + Paracetamol,27.09,22.70,1
+53,Diclonac Gel,Pain Relief,Branded,Diclofenac Gel 1%,130.00,113.06,0
+54,Diclofenac Gel 1% Gel (Generic),Pain Relief,Generic,Diclofenac Gel 1%,71.71,59.06,0
+55,Ibugesic 400 Tablet,Pain Relief,Branded,Ibuprofen 400mg,30.00,24.80,0
+56,Ibuprofen 400mg Tablet (Generic),Pain Relief,Generic,Ibuprofen 400mg,19.33,16.25,0
+57,Etorix 90 Tablet,Pain Relief,Branded,Etoricoxib 90mg,220.00,205.39,1
+58,Etoricoxib 90mg Tablet (Generic),Pain Relief,Generic,Etoricoxib 90mg,98.66,84.50,1
+59,Tramacet Tablet,Pain Relief,Branded,Tramadol 50mg + Paracetamol,180.00,167.54,1
+60,Tramadol 50mg + Paracetamol Tablet (Generic),Pain Relief,Generic,Tramadol 50mg + Paracetamol,84.10,75.01,1
+61,Hydrolyte ORS Powder (Orange),Fever & Cold,Branded,Oral Rehydration Salts,25.00,23.24,0
+62,Steam Inhaler Capsules,Fever & Cold,1mg Own Brand,Menthol + Eucalyptus,90.00,79.86,0
+63,Vitamin C 500mg Chewable,Vitamins & Supplements,1mg Own Brand,\N,209.00,188.81,0
+64,Vitamin D3 60000 IU Capsule,Vitamins & Supplements,1mg Own Brand,\N,1179.00,1089.71,0
+65,Multivitamin Men,Vitamins & Supplements,Branded,\N,1429.00,1209.19,0
+66,Multivitamin Women,Vitamins & Supplements,Branded,\N,649.00,573.00,0
+67,Omega 3 Fish Oil 1000mg,Vitamins & Supplements,Branded,\N,669.00,633.00,0
+68,Biotin 10000mcg,Vitamins & Supplements,Branded,\N,1389.00,1297.76,0
+69,Calcium + Vitamin D3,Vitamins & Supplements,Branded,\N,949.00,762.17,0
+70,Zinc 50mg,Vitamins & Supplements,1mg Own Brand,\N,979.00,923.34,0
+71,Iron + Folic Acid,Vitamins & Supplements,1mg Own Brand,\N,1019.00,964.65,0
+72,B-Complex with Vitamin C,Vitamins & Supplements,1mg Own Brand,\N,1639.00,1373.52,0
+73,Whey Protein 1kg Chocolate,Vitamins & Supplements,1mg Own Brand,\N,1159.00,1030.18,0
+74,Ashwagandha 500mg,Vitamins & Supplements,Branded,\N,809.00,704.89,0
+75,Apple Cider Vinegar,Vitamins & Supplements,Branded,\N,1529.00,1372.18,0
+76,Glucosamine 1500mg,Vitamins & Supplements,1mg Own Brand,\N,389.00,331.14,0
+77,Magnesium Glycinate,Vitamins & Supplements,Branded,\N,559.00,518.57,0
+78,Vitamin B12 1500mcg,Vitamins & Supplements,Branded,\N,339.00,311.60,0
+79,Collagen Peptides,Vitamins & Supplements,Branded,\N,419.00,397.65,0
+80,Plant Protein 500g,Vitamins & Supplements,Branded,\N,859.00,798.52,0
+81,Sunscreen SPF 50 Gel,Skin Care,Branded,\N,739.00,645.11,0
+82,Moisturising Lotion 400ml,Skin Care,Branded,\N,419.00,351.23,0
+83,Niacinamide 10% Serum,Skin Care,Branded,\N,789.00,638.38,0
+84,Anti-dandruff Shampoo,Skin Care,Branded,\N,279.00,256.37,0
+85,Salicylic Acid Face Wash,Skin Care,Branded,\N,739.00,607.28,0
+86,Ketoconazole Cream 2%,Skin Care,1mg Own Brand,\N,259.00,244.74,0
+87,Calamine Lotion,Skin Care,Branded,\N,679.00,610.91,0
+88,Hyaluronic Acid Serum,Skin Care,1mg Own Brand,\N,359.00,306.76,0
+89,Lip Balm SPF 15,Skin Care,Branded,\N,279.00,227.63,0
+90,Clotrimazole Dusting Powder,Skin Care,1mg Own Brand,\N,339.00,272.55,0
+91,Aloe Vera Gel,Skin Care,Branded,\N,749.00,676.79,0
+92,Acne Spot Gel,Skin Care,Branded,\N,739.00,655.35,0
+93,Hand Sanitizer 500ml,Personal Care,Branded,\N,839.00,752.13,0
+94,Adult Diapers (M) 10s,Personal Care,Branded,\N,349.00,318.44,0
+95,Sanitary Pads XL 30s,Personal Care,Branded,\N,659.00,551.49,0
+96,Baby Wipes 72s,Personal Care,Branded,\N,439.00,352.25,0
+97,Antiseptic Liquid 500ml,Personal Care,1mg Own Brand,\N,489.00,423.77,0
+98,Cotton Roll 400g,Personal Care,Branded,\N,429.00,358.45,0
+99,Toothpaste Sensitive,Personal Care,Branded,\N,79.00,70.44,0
+100,Mouthwash 500ml,Personal Care,1mg Own Brand,\N,289.00,251.85,0
+101,N95 Mask 5s,Personal Care,Branded,\N,229.00,210.41,0
+102,Disposable Gloves 100s,Personal Care,Branded,\N,659.00,567.37,0
+103,Crepe Bandage 10cm,Personal Care,Branded,\N,109.00,103.10,0
+104,First Aid Kit,Personal Care,Branded,\N,519.00,481.74,0
+105,Digital Thermometer,Devices,1mg Own Brand,\N,2789.00,2323.94,0
+106,Pulse Oximeter,Devices,Branded,\N,1269.00,1151.18,0
+107,BP Monitor Automatic,Devices,1mg Own Brand,\N,2039.00,1659.79,0
+108,Glucometer Kit,Devices,1mg Own Brand,\N,2909.00,2400.11,0
+109,Glucometer Strips 50s,Devices,1mg Own Brand,\N,659.00,583.10,0
+110,Nebulizer Machine,Devices,Branded,\N,1059.00,915.49,0
+111,Steam Vaporizer,Devices,Branded,\N,1419.00,1288.74,0
+112,Weighing Scale Digital,Devices,Branded,\N,1549.00,1371.50,0
+113,Hot Water Bag,Devices,1mg Own Brand,\N,1109.00,1001.49,0
+114,Heating Pad Electric,Devices,Branded,\N,2329.00,2019.87,0
+115,Knee Support (L),Devices,1mg Own Brand,\N,1469.00,1179.09,0
+116,Lumbar Belt,Devices,Branded,\N,1219.00,1046.92,0

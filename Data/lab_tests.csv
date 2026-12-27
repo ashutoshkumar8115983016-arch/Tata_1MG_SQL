@@ -1,0 +1,21 @@
+﻿test_id,test_name,test_category,price
+1,Complete Blood Count (CBC),Fever Panel,349.00
+2,Dengue NS1 Antigen,Fever Panel,899.00
+3,Malaria Antigen,Fever Panel,499.00
+4,Typhoid (Widal),Fever Panel,399.00
+5,HbA1c,Diabetes,499.00
+6,Fasting Blood Sugar,Diabetes,149.00
+7,Lipid Profile,Heart,599.00
+8,Thyroid Profile (T3 T4 TSH),Thyroid,549.00
+9,Liver Function Test,Organ Health,699.00
+10,Kidney Function Test,Organ Health,699.00
+11,Vitamin D (25-OH),Vitamins,1199.00
+12,Vitamin B12,Vitamins,899.00
+13,Iron Studies,Vitamins,799.00
+14,Urine Routine,Routine,199.00
+15,CRP (C-Reactive Protein),Fever Panel,599.00
+16,Full Body Checkup Basic,Packages,1499.00
+17,Full Body Checkup Advanced,Packages,2999.00
+18,Women Wellness Package,Packages,2499.00
+19,PSA Total,Men's Health,799.00
+20,Allergy Panel,Allergy,1999.00
