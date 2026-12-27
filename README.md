@@ -30,6 +30,6 @@ tata1mg-sql-analysis/
 │
 ├── Data/                   # CSV / raw data files (if any)
 ├── Postgresql/             # PostgreSQL schema + queries
-│   ├── schema.sql          # Database schema & data
+│   ├── tata1mg_db.sql          # Database schema & data
 │   └── Business_review.sql # Business analysis queries
 └── README.md               # Project documentation
